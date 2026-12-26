@@ -1,9 +1,9 @@
 class Dots < Formula
   desc "Cross-platform dotfiles manager, backup engine and machine provisioner"
   homepage "https://github.com/kevnnard/dots"
-  url "https://codeload.github.com/kevnnard/dots/tar.gz/refs/tags/v1.9.0"
-  version "1.9.0"
-  sha256 "208654124ed929fb8d16d131cd242788f1ac4e7915b3f8675b72ae27c825b92e"
+  url "https://codeload.github.com/kevnnard/dots/tar.gz/refs/tags/v1.10.0"
+  version "1.10.0"
+  sha256 "e86562badb9034ef5dca6b8d9db5e209c9496bed090e7f305a0d6974a758ec87"
   head "https://github.com/kevnnard/dots.git", branch: "main"
 
   depends_on "go" => :build
